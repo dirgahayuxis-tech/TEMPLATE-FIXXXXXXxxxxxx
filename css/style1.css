@@ -1,0 +1,115 @@
+.main-header {
+    background-color: #007bff; /* Warna Biru */
+    padding: 40px 0;
+    color: white;
+}
+
+.main-header h1 {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Ukuran Gambar Menu Agar Seragam */
+.menu-img {
+    height: 250px;
+    object-fit: cover;
+    width: 100%;
+}
+
+/* Tambahan Style */
+section h2 {
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.card {
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Efek melayang saat kursor di atas gambar */
+}
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #280872;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+}
+
+header nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+header nav ul li {
+    display: inline;
+    margin: 0px 10px;
+    border-right: 1px dotted #f9f9f9;
+    padding-right: 20px;
+}
+
+header nav ul li a:hover {
+    font-weight: bold;
+}
+
+header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+section {
+    padding: 50px 0;
+    text-align: center;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.menu-item img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto 10px;
+    scrollbar-shadow-color: 0 4px 8px rgba(0, 0, 0, 0.1);
+    
+}
+
+#hours {
+    background-color: #f9f9f9;
+    padding: 50px 0;
+}
+
+#hours p {
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+footer {
+    background-color: #280872;
+    color: #fff;
+    text-align: center;
+    padding: 2px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+
+}
+
